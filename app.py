@@ -1,1 +1,5 @@
-print("Hello from CLASS-DEMO2012")
+# app.py - פרויקט הדגמה ל-CI/CD ואבטחה
+def main():
+    print("שלום מהפרויקט!")
+
+main()
